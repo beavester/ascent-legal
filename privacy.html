@@ -16,7 +16,7 @@
 </head>
 <body>
   <h1>Privacy Policy for Ascent</h1>
-  <p class="muted"><strong>Last Updated: July 3, 2026</strong></p>
+  <p class="muted"><strong>Last Updated: July 21, 2026</strong></p>
 
   <h2>Introduction</h2>
   <p>Ascent ("we," "our," or "us") is committed to protecting your privacy. This policy explains what data we collect, how we use it, and when it is shared.</p>
@@ -27,22 +27,25 @@
     <li>Goal and habit data</li>
     <li>Journal entries (morning intentions and evening reviews)</li>
     <li>App settings and preferences</li>
-    <li>Messages you type to the AI coach</li>
+    <li>Text and context used by AI-powered features, which may include goals, habits, tasks, reminders, and progress information</li>
     <li>Account information, only if you create an optional account: your email address and a sign-in identifier from Apple, Google, or email verification</li>
   </ul>
 
   <h3>Automatically Collected Information</h3>
   <ul>
-    <li>Usage signals needed for reliability and improvement</li>
-    <li>Device information (device type, operating system version)</li>
+    <li>Limited product-interaction signals used to understand onboarding and retention: whether onboarding steps were reached, and whether the app, any habit, a curriculum task, or a two-minute version was used on a local calendar day</li>
+    <li>Setup choices such as whether you confirmed or skipped widget setup or Screen Time setup</li>
+    <li>Basic app context: platform, app/runtime version, event time, local calendar date, and time-zone offset</li>
+    <li>A random analytics-install identifier that is separate from your Ascent account, RevenueCat customer, and advertising identifiers; our server stores only a cryptographic hash of this identifier</li>
     <li>Screen Time data, only if you grant Screen Time permission</li>
   </ul>
+  <p><strong>Usage analytics never includes</strong> habit names or IDs, goals, task or reminder text, journal content, selected apps, Screen Time totals, email addresses, account IDs, advertising IDs, or free-form event text. We do not use analytics for cross-app tracking or advertising.</p>
 
   <h2>AI Data Sharing (Third-Party Providers)</h2>
-  <p>Ascent includes optional AI features. Before any AI request is sent to a third-party provider, the app asks for your permission.</p>
-  <p>If you allow AI data sharing, the app may send:</p>
+  <p>Ascent includes optional AI-powered features. When you choose to use one, Ascent sends the information needed for that request through its backend to an AI provider.</p>
+  <p>Depending on the feature, the app may send:</p>
   <ul>
-    <li>Your AI coach message</li>
+    <li>Your request text or selected task</li>
     <li>Goal text</li>
     <li>Habit names and completion context</li>
     <li>Streak and motivation battery context used to generate responses</li>
@@ -50,16 +53,15 @@
   <p>Data is sent to one of these providers:</p>
   <ul>
     <li>Google (Gemini)</li>
-    <li>Anthropic (Claude)</li>
-    <li>OpenAI</li>
+    <li>Cerebras</li>
   </ul>
-  <p>If you do not allow AI data sharing, no third-party AI request is sent.</p>
 
   <h2>How We Use Information</h2>
   <ul>
     <li>Provide app functionality (habits, progress, reminders)</li>
-    <li>Power optional AI coaching responses</li>
+    <li>Generate AI-assisted curriculum and two-minute action suggestions</li>
     <li>Calculate motivation battery when Screen Time permission is granted</li>
+    <li>Measure aggregate onboarding completion, feature usage, and day-based retention so we can improve the product</li>
     <li>Improve reliability and performance</li>
   </ul>
 
@@ -78,14 +80,15 @@
     <li>Most app data is stored locally on your device</li>
     <li>Sensitive local secrets are stored in secure device storage</li>
     <li>No account is required for core app usage; accounts are optional (see "Optional Accounts")</li>
+    <li>Raw pseudonymous product-interaction events are stored for no more than 90 days and then automatically deleted</li>
+    <li>Analytics dashboards contain aggregate counts and do not expose individual installation records</li>
   </ul>
 
   <h2>Third-Party Services</h2>
   <h3>AI Providers</h3>
   <ul>
     <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
-    <li><a href="https://www.anthropic.com/privacy">Anthropic Privacy Policy</a></li>
-    <li><a href="https://openai.com/privacy">OpenAI Privacy Policy</a></li>
+    <li><a href="https://www.cerebras.ai/privacy-policy">Cerebras Privacy Policy</a></li>
   </ul>
 
   <h3>RevenueCat</h3>
@@ -93,6 +96,9 @@
 
   <h3>Supabase</h3>
   <p>Used for optional account authentication (Sign in with Apple, Google, or email code). Stores your email address and account identifier only. <a href="https://supabase.com/privacy">Supabase Privacy Policy</a>.</p>
+
+  <h3>Cloudflare</h3>
+  <p>Used to operate Ascent's backend and first-party analytics database. Analytics is not sent to an advertising or third-party product-analytics platform. <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a>.</p>
 
   <h3>Apple Services</h3>
   <ul>
@@ -104,18 +110,20 @@
   <h2>Data Sharing</h2>
   <p>We do not sell personal information. Data is shared only as needed to operate features:</p>
   <ul>
-    <li>AI providers for optional AI coaching (only after permission)</li>
+    <li>AI providers to process requests for optional AI-powered features</li>
     <li>RevenueCat for subscription processing and, if you sign in, linking your subscription to your account</li>
     <li>Supabase for optional account authentication</li>
+    <li>Cloudflare to operate the backend and store the limited pseudonymous usage events described above</li>
     <li>Apple services for required platform functionality</li>
   </ul>
 
   <h2>Your Controls</h2>
   <ul>
-    <li>Grant or revoke AI data sharing in <strong>Settings &gt; Data &amp; Privacy</strong></li>
+    <li>Turn off <strong>Settings &gt; Data &amp; Privacy &gt; Share Anonymous Usage</strong> at any time. Collection stops immediately and Ascent requests deletion of the analytics rows associated with that installation; if offline, the deletion request is kept and retried later</li>
+    <li>Avoid third-party AI processing by not using optional AI-powered features</li>
     <li>Revoke Screen Time permission in iOS Settings</li>
     <li>Disable notifications in iOS Settings or in-app settings</li>
-    <li>Reset local app data in app settings</li>
+    <li>Reset all app data in app settings; this also rotates the separate analytics identifier and requests deletion of its server-side rows</li>
     <li>Sign out of your optional account, or permanently delete it, in <strong>Settings &gt; Account</strong></li>
   </ul>
 
