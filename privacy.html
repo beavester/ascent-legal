@@ -16,7 +16,7 @@
 </head>
 <body>
   <h1>Privacy Policy for Ascent</h1>
-  <p class="muted"><strong>Last Updated: July 21, 2026</strong></p>
+  <p class="muted"><strong>Last Updated: December 23, 2026</strong></p>
 
   <h2>Introduction</h2>
   <p>Ascent ("we," "our," or "us") is committed to protecting your privacy. This policy explains what data we collect, how we use it, and when it is shared.</p>
@@ -33,10 +33,13 @@
 
   <h3>Automatically Collected Information</h3>
   <ul>
-    <li>Limited product-interaction signals used to understand onboarding and retention: whether onboarding steps were reached, and whether the app, any habit, a curriculum task, or a two-minute version was used on a local calendar day</li>
+    <li>Limited product-interaction signals used to understand onboarding and retention: whether onboarding steps were reached, which starting option you picked from our fixed list, whether you checked off a first item, and whether the app, any habit, a curriculum task, or a two-minute version was used on a local calendar day</li>
     <li>Setup choices such as whether you confirmed or skipped widget setup or Screen Time setup</li>
+    <li>Whether the Pro offer was shown and which of its buttons was tapped, and whether the app asked Apple to show its rating box. Usage analytics does not record whether you bought anything or left a rating</li>
+    <li>Whether the copy came from the App Store or from TestFlight, so test copies can be left out of our counts</li>
     <li>Basic app context: platform, app/runtime version, event time, local calendar date, and time-zone offset</li>
     <li>A random analytics-install identifier that is separate from your Ascent account, RevenueCat customer, and advertising identifiers; our server stores only a cryptographic hash of this identifier</li>
+    <li>Crash, error and performance reports: what went wrong and where in the app's code, how long things took, and technical details such as device model, iOS version, and app version. These reports are separate from usage analytics</li>
     <li>Screen Time data, only if you grant Screen Time permission</li>
   </ul>
   <p><strong>Usage analytics never includes</strong> habit names or IDs, goals, task or reminder text, journal content, selected apps, Screen Time totals, email addresses, account IDs, advertising IDs, or free-form event text. We do not use analytics for cross-app tracking or advertising.</p>
@@ -80,7 +83,7 @@
     <li>Most app data is stored locally on your device</li>
     <li>Sensitive local secrets are stored in secure device storage</li>
     <li>No account is required for core app usage; accounts are optional (see "Optional Accounts")</li>
-    <li>Raw pseudonymous product-interaction events are stored for no more than 90 days and then automatically deleted</li>
+    <li>Raw pseudonymous product-interaction events are stored for no more than 90 days and then automatically deleted. The hashed analytics-install identifier, with the first and last day that copy was opened, is deleted 90 days after it was last opened. Only totals that do not describe any single installation are kept longer</li>
     <li>Analytics dashboards contain aggregate counts and do not expose individual installation records</li>
   </ul>
 
@@ -100,6 +103,9 @@
   <h3>Cloudflare</h3>
   <p>Used to operate Ascent's backend and first-party analytics database. Analytics is not sent to an advertising or third-party product-analytics platform. <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a>.</p>
 
+  <h3>Sentry</h3>
+  <p>Used to receive crash, error, and performance reports so we can fix problems. <a href="https://sentry.io/privacy/">Sentry Privacy Policy</a>.</p>
+
   <h3>Apple Services</h3>
   <ul>
     <li>Screen Time APIs (with permission)</li>
@@ -114,12 +120,13 @@
     <li>RevenueCat for subscription processing and, if you sign in, linking your subscription to your account</li>
     <li>Supabase for optional account authentication</li>
     <li>Cloudflare to operate the backend and store the limited pseudonymous usage events described above</li>
+    <li>Sentry to receive crash, error, and performance reports</li>
     <li>Apple services for required platform functionality</li>
   </ul>
 
   <h2>Your Controls</h2>
   <ul>
-    <li>Turn off <strong>Settings &gt; Data &amp; Privacy &gt; Share Anonymous Usage</strong> at any time. Collection stops immediately and Ascent requests deletion of the analytics rows associated with that installation; if offline, the deletion request is kept and retried later</li>
+    <li>Turn off <strong>Settings &gt; Data &amp; Privacy &gt; Share Anonymous Usage</strong> at any time. Collection stops immediately and Ascent requests deletion of the analytics rows associated with that installation; if offline, the deletion request is kept and retried later. This switch does not turn off crash reports</li>
     <li>Avoid third-party AI processing by not using optional AI-powered features</li>
     <li>Revoke Screen Time permission in iOS Settings</li>
     <li>Disable notifications in iOS Settings or in-app settings</li>
